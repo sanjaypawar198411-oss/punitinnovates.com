@@ -1,0 +1,8 @@
+version: 3.1.20
+files:
+  - url: Victor-AI-Setup-3.1.20.exe
+    sha512: lW9dk1scXwNhQkLoZmti51CmGVmE++MPRTMYIp70NTGd8sNfwD43v7GIscL/RofdQBwoUgkvutDbJ1cNyLz8FA==
+    size: 836162810
+path: Victor-AI-Setup-3.1.20.exe
+sha512: lW9dk1scXwNhQkLoZmti51CmGVmE++MPRTMYIp70NTGd8sNfwD43v7GIscL/RofdQBwoUgkvutDbJ1cNyLz8FA==
+releaseDate: '2026-11-25T05:00:00.000Z'
