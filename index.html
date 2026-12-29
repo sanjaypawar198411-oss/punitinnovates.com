@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Punit Pawar — Stark Industries" />
+  <title>Victor AI — Voice Assistant for Windows by Punit Pawar</title>
+  <meta name="description" content="Use your voice to open apps, organise files and run routines on Windows. Connect your phone to manage tasks, notes and conversations on the go." />
+  <link rel="canonical" href="https://punitinnovates.com/" />
+  <meta property="og:title" content="Victor AI — Voice Assistant for Windows by Punit Pawar" />
+  <meta property="og:description" content="Use your voice to open apps, organise files and run routines on Windows. Connect your phone to manage tasks, notes and conversations on the go." />
+  <meta property="og:url" content="https://punitinnovates.com/" />
+  <meta property="og:site_name" content="Victor AI — punitinnovates.com" />
+  <meta name="theme-color" content="#040507" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Geist:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="/assets/site.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Stark Industries \u2014 Victor AI", "url": "https://punitinnovates.com", "email": "victorai421@gmail.com", "founder": {"@type": "Person", "name": "Punit Pawar", "jobTitle": "Founder & CEO of Stark Industries | Creator of Victor AI"}, "sameAs": ["https://whatsapp.com/channel/0029Vb966USJZg44yZcz6k0L", "https://www.youtube.com/@VictorAI-421", "https://www.instagram.com/victorai.421/", "https://github.com/sanjaypawar198411-oss/victor-ai"]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Victor AI", "description": "Use your voice to open apps, organise files and run routines on Windows. Connect your phone to manage tasks, notes and conversations on the go.", "operatingSystem": "Windows 10 and 11 (64-bit)", "applicationCategory": "UtilitiesApplication", "softwareVersion": "3.1.20", "downloadUrl": "https://github.com/sanjaypawar198411-oss/victor-ai/releases/download/v3.1.20/Victor-AI-Setup-3.1.20.exe", "author": {"@type": "Person", "name": "Punit Pawar"}, "publisher": {"@type": "Organization", "name": "Stark Industries"}, "offers": {"@type": "Offer", "name": "Generation 3 Lifetime (BYOK)", "price": 3999, "priceCurrency": "INR", "url": "https://punitinnovates.com/pricing/"}}</script>
+</head>
+<body>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+  <div class="shell">
+
+  <div class="nav-wrap">
+    <nav class="navbar">
+      <a href="/" class="nav-brand"><span class="nav-logo">V</span><span class="nav-wordmark">VICTOR AI</span></a>
+      <div class="nav-links"><a href="/" class="active">Home</a><a href="/about/" class="">About</a><a href="/pricing/" class="">Pricing</a><a href="/download/" class="">Download</a><a href="/guide/" class="">Guide</a><a href="/contact/" class="">Contact</a></div>
+      <div class="nav-actions">
+        <a href="/pricing/" class="btn-white btn-sm">Get Started →</a>
+        <button class="nav-hamburger" type="button" aria-label="Menu">☰</button>
+      </div>
+    </nav>
+  </div>
+  <div class="mobile-menu"><a href="/">Home</a><a href="/about/">About</a><a href="/pricing/">Pricing</a><a href="/download/">Download</a><a href="/guide/">Guide</a><a href="/contact/">Contact</a></div>
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow-pill" style="margin-bottom:20px;"><span class="dot dot-cyan"></span> PUNITINNOVATES.COM · VICTOR AI GEN 3</div>
+          <h1 class="hero-title">
+            <span class="line">It's an</span>
+            <span class="line text-cyan-glow">emotional character</span>
+            <span class="line">that lives inside</span>
+            <span class="line h-gradient">the system.</span>
+          </h1>
+          <p class="hero-sub">Open apps, organise files and run routines by voice. Victor remembers your preferences and lets you choose a personality. Created by Punit Pawar at Stark Industries.</p>
+          <div class="hero-cta-row">
+            <a href="https://github.com/sanjaypawar198411-oss/victor-ai/releases/download/v3.1.20/Victor-AI-Setup-3.1.20.exe" class="btn-white">↓ Download for Windows</a>
+            <a href="#pricing" class="btn-dark">See Lifetime Plan →</a>
+          </div>
+          <p class="hero-micro">Windows 10/11 (x64) · v3.1.20 · Free to download. A paid plan unlocks activation.</p>
+        </div>
+        <div class="hero-visual">
+          <div class="orb-stage">
+            <div class="orb-aura"></div>
+            <div class="orb-ring orb-ring-1"></div>
+            <div class="orb-ring orb-ring-2"></div>
+            <div id="hero-orb" class="orb-core">
+              <div class="orb-wave"><i></i><i></i><i></i><i></i><i></i></div>
+              <span id="hero-orb-label" class="mono" style="font-size:11px;letter-spacing:0.18em;color:#e0f2fe;margin-top:8px;">VICTOR CORE</span>
+            </div>
+          </div>
+          <div class="switcher">
+            <button type="button" class="active" data-orb="core">Core</button>
+            <button type="button" data-orb="female">Female</button>
+            <button type="button" data-orb="male">Male</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="section">
+    <div class="container">
+      <div class="header-center">
+        <span class="eyebrow"><span class="dot dot-cyan"></span> INSIDE VICTOR</span>
+        <h2 class="section-title h-gradient">Meet Victor.</h2>
+        <p class="section-sub">A character that lives inside your PC, with a voice, a personality, and a memory of you.</p>
+      </div>
+      <div id="hud-frame" class="app-frame">
+        <div class="app-bar">
+          <div class="win-dots"><span></span><span></span><span></span></div>
+          <span>VICTOR AI v3.1.20 · COMMAND CENTER</span>
+          <span style="color:var(--emerald);">● SYSTEM READY</span>
+        </div>
+        <div class="app-body">
+          <div class="hud-panel">
+            <div class="hud-title">Your World</div>
+            <div class="hud-row">Daily Tech Brief Synced</div>
+            <div class="hud-row">5 Local Memories Active</div>
+            <div class="hud-row">Web Search: Ready</div>
+          </div>
+          <div class="hud-panel" style="text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center;">
+            <div class="hud-title">Living Neural Core</div>
+            <div class="orb-wave" style="height:44px;margin:10px 0;"><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="mono" style="font-size:11px;color:var(--text-muted);">MEMORY · SKILLS · CHARACTER · SETTINGS</div>
+          </div>
+          <div class="hud-panel">
+            <div class="hud-title">Voice / Notes</div>
+            <div class="hud-row">"Open VS Code &amp; summarize today's tasks"</div>
+            <div class="hud-row" style="color:var(--cyan);">Victor: Ready, sir. Executing now.</div>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center;">
+        <div class="switcher" style="margin-top:20px;">
+          <button type="button" class="active" data-hud-theme="#22d3ee">Cyan</button>
+          <button type="button" data-hud-theme="#10b981">Emerald</button>
+          <button type="button" data-hud-theme="#ef4444">Crimson</button>
+        </div>
+      </div>
+      <div class="grid-3" style="margin-top:32px;">
+        <div class="glass strip-card"><h3><span class="dot dot-cyan"></span> Voice</h3><p>Talk naturally in English, Hindi, or Urdu. It answers like someone, not something.</p></div>
+        <div class="glass strip-card"><h3><span class="dot dot-blue"></span> System Core</h3><p>Memory, character, and skills visibly alive inside your desktop.</p></div>
+        <div class="glass strip-card"><h3><span class="dot dot-emerald"></span> Characters</h3><p>An assistant, a mentor, a best friend, or your own custom persona.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid-2">
+        <div class="glass ptt-box">
+          <div class="ptt-screen">
+            <div id="ptt-pill" class="ptt-pill"><span class="dot dot-cyan"></span><span id="ptt-text">Hold ` key to talk to Victor</span></div>
+          </div>
+          <div class="kb">
+            <div class="kb-row">
+              <div id="ptt-key" class="kb-key kb-hot">` ~</div>
+              <div class="kb-key">1</div><div class="kb-key">2</div><div class="kb-key">3</div><div class="kb-key">4</div><div class="kb-key">5</div><div class="kb-key">6</div><div class="kb-key">7</div><div class="kb-key">8</div>
+            </div>
+            <div class="kb-row">
+              <div class="kb-key">Ctrl</div><div class="kb-key" style="flex:4;">Space</div><div class="kb-key">Alt</div>
+            </div>
+          </div>
+          <p class="mono" style="font-size:11px;color:var(--cyan);margin-top:14px;">Try it: hold ` on your keyboard or click the glowing key.</p>
+        </div>
+        <div>
+          <span class="eyebrow"><span class="dot dot-cyan"></span> PUSH-TO-TALK</span>
+          <h2 class="section-title h-gradient">Hold one key. Talk from any app.</h2>
+          <p style="color:var(--text-secondary);font-size:15.5px;">No window switching required. Hold one hotkey while coding, browsing, or gaming and Victor listens instantaneously.</p>
+          <ul class="circuits">
+            <li><span class="dot dot-cyan" style="margin-top:6px;"></span><div><strong>Memory</strong><span>Remembers your name, preferences, and daily context.</span></div></li>
+            <li><span class="dot dot-emerald" style="margin-top:6px;"></span><div><strong>Skills</strong><span>Opens apps, controls files, automates Windows &amp; browser.</span></div></li>
+            <li><span class="dot dot-rose" style="margin-top:6px;"></span><div><strong>Character</strong><span>Switch personalities or customize your own assistant.</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid-2">
+        <div>
+          <span class="eyebrow"><span class="dot dot-cyan"></span> YOUR WORLD</span>
+          <h2 class="section-title h-gradient">Three things for you, every day.</h2>
+          <p style="color:var(--text-secondary);font-size:15.5px;">Victor combines your local memory with live web intelligence to prepare three tailored daily briefs right inside your desktop.</p>
+        </div>
+        <div class="glass" style="padding:26px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;">
+            <span class="eyebrow">YOUR WORLD · LIVE</span>
+            <button id="world-refresh" type="button" class="btn-dark btn-sm" style="padding:6px 12px;font-size:12px;">↻ Refresh</button>
+          </div>
+          <div id="world-picks"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid-2">
+        <div>
+          <div class="phone">
+            <div class="phone-in">
+              <div style="width:100%;display:flex;justify-content:space-between;font-family:var(--font-mono);font-size:10.5px;color:var(--text-muted);"><span>PC LINK · VICTOR</span><span id="call-timer" style="color:var(--cyan);">00:09</span></div>
+              <div class="phone-orb">LISTENING</div>
+              <div style="display:flex;gap:12px;">
+                <span class="eyebrow-pill" style="color:var(--emerald);"><span class="dot dot-emerald"></span> ENCRYPTED</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <span class="eyebrow"><span class="dot dot-cyan"></span> VICTOR REMOTE</span>
+          <h2 class="section-title h-gradient">Victor, in your pocket.</h2>
+          <p style="color:var(--text-secondary);font-size:15.5px;">Chat with Victor, use your phone as a microphone and manage tasks, notes and routines. Sign in with the same Google account on both devices, then open Settings → Victor Remote on your PC to pair them.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="section">
+    <div class="container">
+      <div class="header-center">
+        <span class="eyebrow-pill"><span class="dot dot-amber"></span> FROM PEOPLE WHO RUN IT</span>
+        <h2 class="section-title h-gradient">They Didn't Buy Software. They Lived It.</h2>
+      </div>
+    </div>
+    <div class="marquee">
+      <div class="track">
+        <div class="rev-card"><strong>Verified User · Windows</strong><p>&ldquo;Setup was super smooth and support from Stark Industries was instant.&rdquo;</p><span class="tag">IN-APP</span></div>
+        <div class="rev-card"><strong>Ahmed R. · Karachi</strong><p>&ldquo;Truly gives that JARVIS-level feeling where my desktop feels alive.&rdquo;</p><span class="tag">WHATSAPP</span></div>
+        <div class="rev-card"><strong>Rohan K. · Mumbai</strong><p>&ldquo;Push-to-talk from any app is a game changer. Worth every rupee.&rdquo;</p><span class="tag">WHATSAPP</span></div>
+        <div class="rev-card"><strong>Verified User · Windows</strong><p>&ldquo;Setup was super smooth and support from Stark Industries was instant.&rdquo;</p><span class="tag">IN-APP</span></div>
+        <div class="rev-card"><strong>Ahmed R. · Karachi</strong><p>&ldquo;Truly gives that JARVIS-level feeling where my desktop feels alive.&rdquo;</p><span class="tag">WHATSAPP</span></div>
+        <div class="rev-card"><strong>Rohan K. · Mumbai</strong><p>&ldquo;Push-to-talk from any app is a game changer. Worth every rupee.&rdquo;</p><span class="tag">WHATSAPP</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section id="pricing" class="section">
+    <div class="container">
+      <div class="grid-2">
+        <div class="pricing-card">
+          <span class="best-pill">BEST VALUE</span>
+          <div class="eyebrow" style="color:#93c5fd;">LIFETIME LICENCE · GEN 3</div>
+          <div class="price-big">₹3,999 <small>one-time</small></div>
+          <p style="color:var(--text-secondary);font-size:14px;margin:0 0 20px;">No monthly fee. Yours for life on up to 3 PCs.</p>
+          <a href="https://wa.me/919356791463" target="_blank" class="btn-blue btn-full">GET LIFETIME →</a>
+          <ul class="checks">
+            <li>All future Generation 3 updates included</li>
+            <li>Use on up to 3 Windows PCs</li>
+            <li>Month 1 Victor Cloud free + BYOK support</li>
+            <li>VIP WhatsApp community &amp; direct support</li>
+          </ul>
+        </div>
+        <div>
+          <span class="eyebrow"><span class="dot dot-blue"></span> SIMPLE PRICING</span>
+          <h2 class="section-title h-gradient">Own it for lifetime.</h2>
+          <p style="color:var(--text-secondary);font-size:15.5px;">One payment, lifetime access. Or skip API keys completely with optional Victor Cloud monthly plans (Basic ₹1,599/mo · Power ₹4,199/mo).</p>
+          <div class="meta-strip">
+            <div><div class="k">Edition</div><div class="v">Gen 3</div></div>
+            <div><div class="k">Payment</div><div class="v">One-time</div></div>
+            <div><div class="k">Renewals</div><div class="v">None</div></div>
+          </div>
+          <div style="margin-top:20px;"><a href="/cloud/" class="btn-dark btn-sm">See Victor Cloud Plans →</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="section">
+    <div class="container-narrow">
+      <div class="glass" style="padding:34px;">
+        <div class="grid-2" style="gap:28px;">
+          <img src="/punit-pawar.jpg" alt="Punit Pawar — Founder &amp; CEO of Stark Industries" class="founder-photo" />
+          <div>
+            <span class="eyebrow-pill" style="margin-bottom:12px;"><span class="dot dot-amber"></span> THE FOUNDER</span>
+            <h2 style="font-size:28px;margin:6px 0 4px;">Punit Pawar</h2>
+            <p style="color:var(--cyan);font-size:13.5px;font-weight:600;margin:0 0 12px;">Founder &amp; CEO of Stark Industries | Creator of Victor AI</p>
+            <p style="color:var(--text-secondary);font-size:14.2px;margin:0 0 14px;">Punit Pawar is passionate about technology, software development, artificial intelligence, innovation, and building intelligent digital solutions.</p>
+            <a href="/about/" class="btn-dark btn-sm">Our story →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="section-tight">
+    <div class="container-narrow">
+      <div class="header-center"><span class="eyebrow-pill">? FAQ</span><h2 class="section-title h-gradient">Common Questions</h2></div>
+      <div class="glass faq-group">
+        <div class="faq-title">About &amp; Pricing</div>
+        <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>What is Victor AI?</span><span>+</span></button><div class="faq-a">Victor AI is an autonomous JARVIS-style AI desktop assistant for Windows 10 &amp; 11 with voice control, local privacy, and deep PC automation.</div></div>
+        <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>Is Lifetime a one-time payment?</span><span>+</span></button><div class="faq-a">Yes! Pay ₹3,999 once and own Generation 3 forever on up to 3 PCs with your own API keys.</div></div>
+        <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>What payment methods are accepted?</span><span>+</span></button><div class="faq-a">PhonePe / UPI, Paytm / UPI, Bank Transfer, and direct WhatsApp activation (+91 93567 91463).</div></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="/" class="nav-brand" style="margin-bottom:12px;"><span class="nav-logo">V</span><span class="nav-wordmark">VICTOR AI</span></a>
+          <p style="font-size:13.5px;color:var(--text-muted);max-width:340px;margin:10px 0;">Autonomous JARVIS-style AI desktop experience for Windows PC. Built by Punit Pawar · Stark Industries — Think. Build. Innovate.</p>
+          <a href="mailto:victorai421@gmail.com" style="font-size:13px;color:var(--cyan);">victorai421@gmail.com</a>
+        </div>
+        <div class="footer-col"><h4>Product</h4><ul><li><a href="/">Overview</a></li><li><a href="/pricing/">Pricing</a></li><li><a href="/cloud/">Victor Cloud</a></li><li><a href="/download/">Download</a></li></ul></div>
+        <div class="footer-col"><h4>Company</h4><ul><li><a href="/about/">About Punit</a></li><li><a href="/guide/">Setup Guide</a></li><li><a href="/contact/">Contact</a></li><li><a href="https://whatsapp.com/channel/0029Vb966USJZg44yZcz6k0L" target="_blank">WhatsApp Channel</a></li></ul></div>
+        <div class="footer-col"><h4>Social</h4><ul><li><a href="https://www.youtube.com/@VictorAI-421" target="_blank">YouTube</a></li><li><a href="https://www.instagram.com/victorai.421/" target="_blank">Instagram</a></li><li><a href="https://github.com/sanjaypawar198411-oss/victor-ai" target="_blank">GitHub</a></li><li><a href="https://wa.me/919356791463" target="_blank">Direct Support</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Punit Pawar · Stark Industries · punitinnovates.com</span>
+        <span><span class="dot dot-emerald"></span> Victor AI for Windows · v3.1.20</span>
+      </div>
+    </div>
+  </footer>
+  </div>
+  <script src="/assets/site.js" defer></script>
+</body>
+</html>
