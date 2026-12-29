@@ -1,0 +1,34 @@
+[
+  {
+    "id": "free",
+    "name": "Free",
+    "dailyCredits": 10,
+    "usd": 0,
+    "inr": 0
+  },
+  {
+    "id": "basic",
+    "name": "Basic",
+    "dailyCredits": 100,
+    "usd": 19,
+    "inr": 1599,
+    "devices": 1
+  },
+  {
+    "id": "pro",
+    "name": "Pro",
+    "dailyCredits": 350,
+    "usd": 49,
+    "inr": 4199,
+    "devices": 3
+  },
+  {
+    "id": "lifetime",
+    "name": "Lifetime (BYOK)",
+    "dailyCredits": 0,
+    "usd": 49,
+    "inr": 3999,
+    "devices": 3,
+    "byok": true
+  }
+]
